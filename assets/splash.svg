@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1242" height="2436" viewBox="0 0 1242 2436">
+  <rect width="1242" height="2436" fill="#ffffff"/>
+  <g transform="translate(621, 1218) scale(3)">
+    <rect width="120" height="120" fill="#3498db" rx="24" ry="24" transform="translate(-60, -60)"/>
+    <path d="M -30,0 L -10,20 L 30,-20" stroke="white" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="621" y="1500" font-family="Arial" font-size="80" text-anchor="middle" fill="#333333">Todo App</text>
+</svg>
